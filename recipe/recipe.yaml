@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.17.1"
+  version: "1.18.0"
 
 package:
   name: revive
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/mgechev/revive/archive/v${{ version }}.tar.gz
-  sha256: 52782382c491aacbf2074df09cbd2e5105c3c0c4fac44b3e273f616068a51d75
+  sha256: 122a7783c7679e227173787ce452248affce9c79bbb21f7606a9d387306c3313
 
 build:
   number: 0
